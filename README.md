@@ -13,13 +13,12 @@ Dies ist ein Python-Skript, um die Gewinner im LIONS-Club-Elztal-Adventskalender
    - `LIONS_LOGIN_MAIL`: E-Mail-Adresse für den SMTP-Login
    - `LIONS_MAIL_PASSWORD`: Passwort bzw. App-Passwort des E-Mail-Kontos
    - `LIONS_GEWINNNUMMER`: persönliche Losnummer
-3. Das Skript ausführen: `python Türchen-Öffner.py`
+3. (Optional) Den E-mail text in Türchen öffner personalisieren.
 4. (Optional) Aufgabenplanung einrichten, um das Skript einmal täglich laufen zu lassen.
+5. Das Skript ausführen: `python Türchen-Öffner.py`
 
 ## Hinweise
 
-- Die `.env` wird automatisch vom Skript gelesen. Werte, die bereits als Umgebungsvariable gesetzt sind, haben Vorrang.
-- Die `.env` enthält sensible Zugangsdaten und ist daher in `.gitignore` eingetragen. Nicht weitergeben oder committen.
 - Für viele Provider (z. B. Gmail) muss ein App-Passwort statt des normalen Kontopassworts verwendet werden.
 
 ## Dokumentation
