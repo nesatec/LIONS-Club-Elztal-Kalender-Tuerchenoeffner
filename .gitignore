@@ -1,0 +1,9 @@
+# Lokale Konfiguration mit Zugangsdaten
+.env
+
+# Python-Cache
+__pycache__/
+*.py[cod]
+
+# VS Code
+.vscode/
