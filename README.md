@@ -5,7 +5,7 @@ Dies ist ein Python-Skript, um die Gewinner im LIONS-Club-Elztal-Adventskalender
 ## Setup
 
 1. ZIP-Datei herunterladen und alles in den gleichen Ordner entpacken.
-2. Die Datei `.env` öffnen und die eigenen Werte eintragen:
+2. Im gleichen ordner die Datei `.env` erstellen und die eigenen Werte eintragen:
    - `LIONS_MAIL_FROM`: Absender-E-Mail-Adresse
    - `LIONS_MAIL_TO`: Empfänger-E-Mail-Adresse (für E-Mails an sich selbst identisch mit `From`)
    - `LIONS_SMTP_SERVER`: SMTP-Server des E-Mail-Providers (z. B. `smtp.gmail.com`)
